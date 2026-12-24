@@ -1,1 +1,1 @@
-"""Offline analysis of completed MissFirst experiments."""
+"""Closed synthetic checks of fixed-order stopping-time statistics."""
