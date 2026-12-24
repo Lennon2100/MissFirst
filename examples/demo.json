@@ -1,0 +1,18 @@
+{
+  "description": "Synthetic arithmetic example using the IPv6 documentation range.",
+  "run_configs": [
+    {"run_id":"a","protocol":"demo","method":"Example A","study":"end_to_end","historical_snapshot_id":"h","total_packets_sent":40},
+    {"run_id":"b","protocol":"demo","method":"Example B","study":"end_to_end","historical_snapshot_id":"h","total_packets_sent":40}
+  ],
+  "historical_frp_snapshots": [
+    {"snapshot_id":"h","protocol":"demo","entries":[{"cidr":"2001:db8::/50"}]}
+  ],
+  "confirmations": {
+    "a":[{"cidr":"2001:db8::/48","confirmed_at_total_packets":40},{"cidr":"2001:db8::/49","confirmed_at_total_packets":20}],
+    "b":[{"cidr":"2001:db8:0:8000::/49","confirmed_at_total_packets":20},{"cidr":"2001:db8:0:8000::/49","confirmed_at_total_packets":40}]
+  },
+  "budget_checkpoints": [
+    {"run_id":"a","checkpoint":20,"confirmations":1,"new_ipv6_addresses":"302231454903657293676544"},
+    {"run_id":"b","checkpoint":20,"confirmations":1,"new_ipv6_addresses":"604462909807314587353088"}
+  ]
+}

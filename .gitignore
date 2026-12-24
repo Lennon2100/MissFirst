@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local inputs, archives and experiment reports
+/local/
+/data/
+/datasets/
+/results/
+/FRP_sources/
+/FRP-watcher/
+/FRPlist/
+/Gungnir/
+/Luori/
+/comparison_*/source/
+/comparison_*/with_missfirst/
+/comparison_*/*.csv
+/comparison_*/results.json
+/report.json
+*.pfx2as
+*.pfx2as.gz
+routeviews-rv6-*.txt
+*.zip
+*.pcap
+*.pcapng
+*.parquet
+*.jsonl
